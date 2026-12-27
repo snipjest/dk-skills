@@ -43,5 +43,3 @@ Present designs so the user can absorb each one, then compare them in prose. Con
 After comparing, give your own recommendation: which design you think is strongest and why. If elements from different designs would combine well, propose a hybrid.
 
 Record an agreed decision in the existing discussion or plan. Do not implement it, create a specification, or launch another review without the appropriate instruction.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-codebase-design).

@@ -52,5 +52,3 @@ The discussion is done when the frontier is empty: every material branch of the 
 If the request was only analysis, report the findings and unresolved decisions and stop; exhaustive product design is not required.
 
 Recommend a specification or plan when the shared sizing rules call for one. Do not create either or start implementation without the user's next instruction.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-grilling).

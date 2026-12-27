@@ -73,5 +73,3 @@ Only offer to create an ADR when all three are true:
 If any of the three is missing, skip the ADR. Offer it to the user rather than recording an unapproved decision as final. Use [ADR-FORMAT.md](ADR-FORMAT.md).
 
 Do not rename code, refactor modules, or create a specification merely because a term was clarified.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-domain-modeling).

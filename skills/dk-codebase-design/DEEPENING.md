@@ -37,5 +37,3 @@ Third-party services you do not control. An injected collaborator may allow beha
 - Tests should survive internal refactors, since they describe behaviour, not implementation.
 - Use the project's available checks; TDD and new automated tests are not mandatory.
 - If an authorized refactor replaces old tests, first account for the behavior they covered. Do not delete tests automatically or discard meaningful coverage.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-codebase-design).

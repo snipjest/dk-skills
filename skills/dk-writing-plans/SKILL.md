@@ -108,5 +108,3 @@ Link the plan for the user to read. Recommend an execution method using this pla
 If a method was already selected, preserve it. Otherwise ask the user to choose, using the interactive tool. Explain which method you recommend and why. Sequential or parallel execution and worker count are choices for this plan, not universal defaults.
 
 Wait for plan approval and an execution instruction. Review or mode selection alone does not start implementation.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-writing-plans).

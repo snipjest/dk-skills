@@ -20,5 +20,3 @@ The user's request to use this skill authorizes its background researcher; do no
 While it works, continue only independent activity already authorized by the user. Follow the harness's background completion mechanism rather than polling. If the worker is read-only, have it return the sourced findings and save the Markdown yourself. If background execution is unavailable, state that and ask before substituting a different method.
 
 Report the file when the research actually finishes. Research does not authorize implementation, a specification, a plan, or nested delegation.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-research).

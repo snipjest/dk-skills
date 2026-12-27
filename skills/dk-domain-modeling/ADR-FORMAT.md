@@ -45,5 +45,3 @@ All three must be true:
 Potential examples include architectural shape, integration patterns, technology choices with meaningful lock-in, non-obvious scope boundaries, deliberate deviations from the obvious approach, and important constraints not visible in code.
 
 If a decision is easy to reverse, unsurprising, or had no real alternative, skip the ADR.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-domain-modeling).

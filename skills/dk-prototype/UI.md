@@ -67,5 +67,3 @@ Record which variant or combination was selected and why, the limits of the expe
 Preserve the standalone prototype under `.scratch/`. If project integration was authorized, report the files still modified and ask about follow-up when needed. Do not automatically promote the winner, delete alternatives or routes, commit to a throwaway branch, or remove the switcher as an unsupervised cleanup.
 
 Prototype code was written under prototype constraints. Product implementation requires a separate assignment and the normal implementation checks.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-prototype).

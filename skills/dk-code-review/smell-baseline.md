@@ -16,5 +16,3 @@ The following baseline wording is retained from Matt Pocock's `code-review`:
 - **Message Chains**: long `a.b().c().d()` navigation the caller shouldn't depend on. → hide the walk behind one method on the first object.
 - **Middle Man**: a class or function that mostly just delegates onward. → cut it, call the real target direct.
 - **Refused Bequest**: a subclass or implementer that ignores or overrides most of what it inherits. → drop the inheritance, use composition.
-
-Source and license: [SOURCES.md](../dk-ask/SOURCES.md#dk-code-review).

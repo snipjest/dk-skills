@@ -47,5 +47,3 @@ When blocked, distinguish missing context, an implementation defect, and a mater
 ## Finish
 
 Verify the integrated assigned result, report open concerns, and stop. Recommend independent review for a substantial stage, but do not launch it without permission. Do not create commits, integrate branches, close external issues, or clean up worktrees.
-
-This is a personal coordination adaptation, not the full original workflow of either author. See [SOURCES.md](../dk-ask/SOURCES.md#dk-implement).

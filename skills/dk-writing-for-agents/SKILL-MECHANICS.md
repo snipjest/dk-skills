@@ -28,5 +28,3 @@ Split a separate model-invoked skill only when an independent trigger earns its 
 ## Router skills
 
 When user-invoked skills multiply past what the user can remember, a router can name the appropriate skills and explain when to reach for each. It recommends; it does not bypass permission gates or automatically start the next stage.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-writing-for-agents).

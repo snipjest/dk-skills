@@ -81,5 +81,3 @@ Present separate `## Standards` and `## Spec` sections. Do not merge the axes in
 End with findings per axis, the most serious issue within each axis, and checks performed or unavailable. If none were found, say so without claiming the absence of all bugs.
 
 A review report does not authorize fixes. Do not edit code, create commits, open PRs, or start a fix/review loop unless the user requested those actions.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-code-review).

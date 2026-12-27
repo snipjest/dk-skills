@@ -30,5 +30,3 @@ If the question is specifically about framework or application integration, prop
 6. **Capture it when done.** Record the answer, its limits, and the prototype path in the existing discussion or plan. Preserve the prototype under `.scratch/` as a primary source. Do not fold the result into production, create a branch, commit it, or delete variants automatically.
 
 An agreed prototype is permission for the experiment, not full implementation. Integrating a prototype with an existing page requires separate agreement on the project files and runtime behavior that will change. Keeping the chosen result in the product is a subsequent implementation assignment.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-prototype).

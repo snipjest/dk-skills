@@ -22,5 +22,3 @@ For proposed extra functionality, inspect actual usage. A reviewer's preference 
 For authorized fixes, handle blocking defects first, then the remaining agreed items. Verify each affected behavior and relevant regressions. Report mistaken or deferred findings with their reason.
 
 Do not start repeated independent review automatically. If fixes repeat without progress, show the unresolved evidence and ask for direction. Keep Git and external publication under the user's control.
-
-Source wording: Superpowers `receiving-code-review`; adaptation details and license in [SOURCES.md](../dk-ask/SOURCES.md#dk-code-review).

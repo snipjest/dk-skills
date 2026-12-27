@@ -59,5 +59,3 @@ When a completed portion or the full frontend task requires confirmed backend ch
 For a substantial completed stage, propose one independent review and wait for permission. Do not invoke it automatically. End after the assigned portion; if the user assigned the whole plan, continue through its ready tasks until that scope is complete or blocked.
 
 Do not commit, create a PR, merge, or remove working materials.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-implement).

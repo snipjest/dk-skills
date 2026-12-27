@@ -73,5 +73,3 @@ trade-offs, and what permission would be needed.>
 Present candidates in order of severity. Keep a recommendation distinct from an agreed change.
 
 Do not edit skills, AGENTS.md, CLAUDE.md, project standards, CI, hooks, or dependencies automatically. Do not publish issues, upload logs, build an export bundle, archive transcripts, or make Git changes. These are separate assignments.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-retro).

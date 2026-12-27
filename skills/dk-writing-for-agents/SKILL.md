@@ -89,5 +89,3 @@ You win twice: fewer tokens, and a sharper hook for the agent to hang its thinki
 When a material change to agent behavior needs validation, read [BEHAVIOR-CHECKS.md](BEHAVIOR-CHECKS.md) and propose a bounded comparison. Writing a draft does not require automatically launching test agents. Label untested instructions honestly.
 
 Do not delete an untested draft, install it, make Git changes, or begin repeated experiments without authorization.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-writing-for-agents).

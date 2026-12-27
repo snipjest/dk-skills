@@ -41,5 +41,3 @@ If the project already has `GLOSSARY-MAP.md`, read it to locate authoritative de
 If several new local contexts genuinely need separate language, a `.scratch/domain/GLOSSARY-MAP.md` can link to `.scratch/domain/<context>/GLOSSARY.md` and state their relationships. Create it lazily, not as setup boilerplate.
 
 If an authoritative glossary already exists, new proposed definitions must be labelled as proposals and linked to that source. Do not maintain two competing approved definitions.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-domain-modeling).

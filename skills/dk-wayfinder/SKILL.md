@@ -130,5 +130,3 @@ There is no mandatory one-question-per-session limit. Respect the user's assigne
 Work on the selected research question through `dk-research`. Several background investigations require a separately agreed scope and concurrency; do not launch every ready research question automatically or wrap each in another delegator.
 
 The map is complete when its relevant questions are resolved and no in-scope fog remains before planning or implementation. Show the resulting route and stop for the user's next instruction.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-wayfinder).

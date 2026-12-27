@@ -37,5 +37,3 @@ Redact secrets before showing or saving excerpts. Preserve the safe source struc
 Do not copy the entire transcript into `.scratch/` merely to make a local report. Reference the originals and save only necessary redacted evidence.
 
 No automatic publication or export. If the user later requests a shareable bundle, agree its scope and redaction, show what would be included, and obtain approval before packaging or publishing it.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-retro).

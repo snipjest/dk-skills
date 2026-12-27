@@ -78,5 +78,3 @@ Follow the framework's established dependency patterns. Do not introduce depende
 
 - For a concrete deepening question with dependencies, read [DEEPENING.md](DEEPENING.md).
 - When the user wants alternative interfaces, read [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md). Agree the comparison and any delegated execution first.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-codebase-design).

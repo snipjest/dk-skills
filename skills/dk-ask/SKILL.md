@@ -74,5 +74,3 @@ Give a concise answer:
 4. Any decision or permission still needed.
 
 This router recommends; it does not invoke the next permission-gated stage. Do not turn a route recommendation into an automatic chain.
-
-Source wording and personal changes: [SOURCES.md](SOURCES.md#dk-ask).

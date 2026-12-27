@@ -101,5 +101,3 @@ If attempted fixes repeat without progress, stop, list the evidence and ruled-ou
 - Preserve diagnostic working artifacts under `.scratch/`; do not automatically delete files or prototypes.
 - State the confirmed cause, checks, and remaining uncertainty in the report and existing plan or discussion record.
 - Do not commit or create a PR.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-diagnosing-bugs).

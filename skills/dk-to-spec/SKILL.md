@@ -75,5 +75,3 @@ In Implementation Decisions, do NOT include specific file paths or code snippets
 Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it within the relevant decision and note briefly that it came from a prototype. Trim to the decision-rich parts, not a working demo, just the important bits.
 
 Do not inflate the list with hypothetical user stories or record a proposed choice as approved.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-to-spec).

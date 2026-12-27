@@ -42,5 +42,3 @@ A small wording comparison can precede expensive end-to-end scenarios. Repeated 
 Save necessary redacted scenarios and results under `.scratch/<topic>/skill-checks/`, or link evidence already saved elsewhere. State the actual number and coverage of runs; do not label structural validation as behavioral proof.
 
 Untested does not mean delete. Never remove drafts, replace installed skills, publish, commit, or deploy as an automatic consequence of this check.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-writing-for-agents).

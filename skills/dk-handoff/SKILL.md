@@ -29,5 +29,3 @@ Redact any sensitive information, such as API keys, passwords, or personally ide
 If the user passed arguments, treat them as a description of what the next session will focus on and tailor the doc accordingly.
 
 Report the path and starting prompt. Do not create a new session, move directories, clear or compact the context, spawn an executor, or perform Git operations. This is a requested transfer aid, not a mandatory artifact after every stage.
-
-Source wording and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-handoff).

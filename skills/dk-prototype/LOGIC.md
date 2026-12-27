@@ -68,5 +68,3 @@ Record which question was settled, the observed answer, remaining limits, and th
 - Logic that reaches into the DOM or relies on button handlers for its rules.
 - A framework, bundler, or server when the question can be answered by one shareable file.
 - Claiming the model's correctness beyond the cases the experiment actually exercised.
-
-Source and personal changes: [SOURCES.md](../dk-ask/SOURCES.md#dk-prototype).
