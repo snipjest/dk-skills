@@ -67,7 +67,6 @@ for (const relative of [
   'dk-ask/shared/workflow.md', 'dk-ask/SOURCES.md',
   'dk-ask/licenses/dk-skills.txt',
   'dk-ask/licenses/matt-pocock.txt', 'dk-ask/licenses/superpowers.txt',
-  'dk-backend-notes/agents/openai.yaml',
   'dk-package-updates/references/javascript-compatibility.md',
 ]) {
   assert((await stat(path.join(skillsRoot, relative))).isFile(), `Missing resource: ${relative}`);

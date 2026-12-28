@@ -1,6 +1,0 @@
-interface:
-  display_name: "Backend Notes"
-  short_description: "Write or update a backend handoff in .scratch/"
-
-policy:
-  allow_implicit_invocation: false

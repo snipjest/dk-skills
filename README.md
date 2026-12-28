@@ -266,9 +266,6 @@ dk-skills/
     │   ├── shared/workflow.md
     │   ├── SOURCES.md
     │   └── licenses/
-    ├── dk-backend-notes/
-    │   ├── SKILL.md
-    │   └── agents/openai.yaml
     └── dk-…/
         ├── SKILL.md
         └── справочники при необходимости
