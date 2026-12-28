@@ -32,7 +32,7 @@ Choose the smallest available way to observe the user's exact symptom:
 
 Prefer an agent-runnable check, but a concrete, observed manual browser reproduction is acceptable. A new automated test and new testing infrastructure are not prerequisites.
 
-Save authorized diagnostic scripts and captured artifacts under the task's `.scratch/` directory. Do not run Git bisection, change branches, mutate production, install tools, or access new external systems without the necessary separate permission.
+Save authorized diagnostic scripts and captured artifacts in the task's `.scratch/<topic>/tmp/` directory. Do not run Git bisection, change branches, mutate production, install tools, or access new external systems without the necessary separate permission.
 
 ### Tighten the loop
 
@@ -98,6 +98,6 @@ If attempted fixes repeat without progress, stop, list the evidence and ruled-ou
 
 - Re-run the original scenario and state the actual result.
 - Remove only temporary code instrumentation you introduced, without disturbing user edits.
-- Preserve diagnostic working artifacts under `.scratch/`; do not automatically delete files or prototypes.
+- Preserve diagnostic working artifacts under `.scratch/`, including `tmp/`; do not automatically move or delete files or prototypes.
 - State the confirmed cause, checks, and remaining uncertainty in the report and existing plan or discussion record.
 - Do not commit or create a PR.

@@ -42,15 +42,19 @@ When an artifact is authorized:
 
 For an explicitly requested backend implementation handoff, use [dk-backend-notes](../../dk-backend-notes/SKILL.md), not the context-continuation handoff. Its instruction body is preserved: follow its specific file naming and create-only local ignore rules instead of adding to an existing `.scratch/.gitignore`. If the note is tracked or not ignored, report the condition rather than changing the index or existing ignore rules.
 
-Use only the artifacts the task needs:
+Use only the artifacts the task needs. Keep task documents at the root of `.scratch/<topic>/`:
 
-- `discussion.md`: agreed decisions, reasons and significant rejected alternatives, constraints, open questions, and the next step.
+- `discussion.md`: agreed decisions, reasons and significant rejected alternatives, constraints, and open questions.
 - `spec.md`: the requested specification.
-- `plan.md`: tasks, dependencies, verification, status, and concise progress.
+- `plan.md`: tasks, dependencies, verification, current status, concise progress, and the next step.
 - `research.md`: the result of a requested standalone investigation.
 - `prototype/`: an agreed standalone experiment and its supporting material.
 - `map.md`: a requested multi-session decision map, replacing duplicate discussion notes for that effort.
 - `handoff.md`: an explicitly requested portable entry point into existing saved state, not a second copy of it.
+
+Put auxiliary files — one-off scripts, logs, screenshots, accessibility snapshots, JSON results, Figma exports, and intermediate assets — in `.scratch/<topic>/tmp/`. Create subdirectories only when useful. Keep existing files where they are; this layout does not authorize moving or deleting them. `tmp/` is storage, not cleanup authorization. A successful command usually needs only its outcome recorded concisely in the plan; save output as a file when it is useful for comparison, continuation, or explaining a failure.
+
+When a plan exists, it is the single source of truth for current status and next step. Keep `discussion.md` for decisions, reasons, constraints, and open questions rather than mirroring progress from the plan.
 
 When domain modeling is used, new local glossary and decision records belong under `.scratch/domain/` as described by `dk-domain-modeling`. Existing authoritative project documents remain authoritative; proposals do not replace them without agreement.
 
@@ -64,13 +68,13 @@ Redact any sensitive information, such as API keys, passwords, or personally ide
 
 For substantial discussion, obtain permission for durable working notes if it has not already been given. Once authorized, update `discussion.md` after each decision round. This is not a specification and does not authorize one.
 
-Before handing work to another session, save the current state in the existing discussion or plan:
+Before handing work to another session, save the current state in the existing plan, or in the discussion record when no plan exists:
 
 - the time of the update and the scope;
 - what is agreed or verified, and what remains uncertain;
 - completed work and blockers;
 - the next useful action;
-- paths to the relevant artifacts and code.
+- paths to the relevant documents, auxiliary files, and code.
 
 Do not duplicate content already captured in other artifacts. Reference it by path or URL instead.
 

@@ -30,7 +30,7 @@ The method does not authorize Git operations or independent review.
 
 Make the smallest complete change consistent with the codebase. Include the callers, configuration, and existing checks the change actually affects; leave unrelated cleanup alone.
 
-Use the project's existing typechecking, linting, tests, and build commands where relevant. Run narrow checks while working, then the suitable broader checks for the assigned portion. Inspect scripts and instructions to find the actual commands rather than guessing them.
+Use the project's existing typechecking, linting, tests, and build commands where relevant. Run narrow checks while working, then the suitable broader checks for the assigned portion. Inspect scripts and instructions to find the actual commands rather than guessing them. Put auxiliary scripts, logs, screenshots, and test results in the task's `.scratch/<topic>/tmp/`, and keep only the outcome needed to support the claim in the report or plan.
 
 TDD is optional, not a required sub-skill. Do not introduce testing infrastructure as a prerequisite. For UI behavior, verify the affected scenarios; for appearance requirements, compare before and after visually.
 
@@ -44,8 +44,8 @@ If a plan exists, update it:
 
 - mark a task done only when the agreed criteria are supported by evidence;
 - record blocked or unverified work honestly;
-- keep concise evidence and any changed interface decision;
-- leave the next action clear for a fresh session.
+- keep the result concise: verified outcome, checks, remaining limits, needed links, and any changed interface decision rather than a log of individual runs;
+- keep current progress and the next action in the plan, with the next action clear for a fresh session.
 
 Report:
 
@@ -58,4 +58,4 @@ When a completed portion or the full frontend task requires confirmed backend ch
 
 For a substantial completed stage, propose one independent review and wait for permission. Do not invoke it automatically. End after the assigned portion; if the user assigned the whole plan, continue through its ready tasks until that scope is complete or blocked.
 
-Do not commit, create a PR, merge, or remove working materials.
+Do not commit, create a PR, merge, move, or remove working materials. `tmp/` does not authorize cleanup.

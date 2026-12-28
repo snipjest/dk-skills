@@ -36,7 +36,7 @@ For responsive UI, default to three representative viewport widths: mobile, tabl
 
 ## Plan template
 
-Save to the authorized `.scratch/<topic>/plan.md`. Keep progress in this file, not in a second mandatory journal.
+Save to the authorized `.scratch/<topic>/plan.md`. Once the plan exists, keep current status, progress, and the next step only in this file. `discussion.md` keeps decisions and reasons, not a second status log.
 
 ```markdown
 # <Feature> Implementation Plan
@@ -74,17 +74,19 @@ Important failure modes and the task responsible for checking each.
 expected result, and limits>
 **Implementation notes:** <only decisions needed to avoid guessing;
 omit when no additional decision is needed>
+**Result when done:** <concise verified outcome, checks, limits, and links
+to needed evidence>
 
 ## Progress and Continuation
 
 **Updated:** <date and time>
-**Completed and verified:** <task IDs and concise evidence>
+**Completed and verified:** <task IDs and brief outcomes>
 **Open decisions / blockers:** <what prevents progress>
 **Next step:** <task or decision>
-**Relevant artifacts:** <paths>
+**Relevant artifacts:** <links to documents and needed files in tmp/>
 ```
 
-Omit irrelevant fields rather than filling the plan with boilerplate. Do not turn each task into a fixed test/code/commit recipe. Precise paths and signatures belong here only when known and useful. A code block is justified for an agreed prototype-derived decision that prose would obscure, not for writing the future implementation.
+Omit irrelevant fields rather than filling the plan with boilerplate. Keep one concise result per completed task, not a chronicle of intermediate runs or command logs. Put auxiliary files in `.scratch/<topic>/tmp/` and link only those needed for comparison, continuation, or a failure. Keep the continuation summary current without copying details already in the task results. Do not turn each task into a fixed test/code/commit recipe. Precise paths and signatures belong here only when known and useful. A code block is justified for an agreed prototype-derived decision that prose would obscure, not for writing the future implementation.
 
 Ask the user whether the granularity feels right, the blocking edges are correct, and any tasks should be merged or split. Iterate until the user approves the breakdown; do not dispatch a plan reviewer automatically.
 
