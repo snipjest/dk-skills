@@ -17,6 +17,12 @@ These are the shared rules for this personal skill set. Read this file before us
 
 For coding tasks (writing, fixing, refactoring, reviewing, or choosing dependencies), read [dk-ponytail](../../dk-ponytail/SKILL.md). It is a cross-cutting approach to the smallest complete change, not another stage or permission to implement, review, or perform Git operations. Use this file's verification rules for checks.
 
+## Design references
+
+Figma designs, mockups, and screenshots convey design intent but can contain errors, omissions, and demo data. Reconcile them with agreed requirements and the existing project; existing code can also be wrong. For a material conflict or one whose significance is unclear, show the discrepancy, recommend an approach, and ask before choosing or correcting it.
+
+Keep observations, inferred requirements, and proposed corrections distinct from user-approved requirements in discussions, specifications, and plans. Honor explicit fidelity requirements; otherwise, a detail's presence in a design or its transcription into an artifact does not by itself make it a user-approved requirement.
+
 ## Interactive decisions
 
 Finding facts is your job, never the user's. Look up what the request, existing artifacts, and relevant code already answer. Do not reopen settled decisions.
@@ -111,6 +117,12 @@ Before claiming a result:
 5. REPORT: State the result with evidence, or state the actual limitation.
 
 Use the project's existing checks and scripts. TDD is not mandatory; neither new tests nor a new test framework are prerequisites for every change. Reuse existing tests where useful, and propose infrastructure separately.
+
+Before choosing a browser-check URL or starting a local server, inspect running servers for the current project, including user-started processes outside the harness. Verify the checkout, listening URL, and target-page response; reuse a suitable server.
+
+Before running builds alongside active dev servers or watchers, check for shared output and cleanup conflicts. Separate ports do not isolate build files. Ask before stopping or restarting user-owned processes.
+
+Check a completed, stable result: a successful build must finish before checks consume its output. Run operations in parallel only when none changes or deletes another's inputs.
 
 Match evidence to the claim: a linter does not prove a successful build; passing tests do not prove every requirement. Verify changed behavior, not just command success. Recheck after changes that invalidate earlier evidence.
 

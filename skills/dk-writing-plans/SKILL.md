@@ -32,6 +32,8 @@ Wide mechanical migrations are the exception. Where a single change breaks many 
 
 In existing codebases, follow established patterns. Do not add a prefactoring task unless it is needed for the requested outcome. Identify known files and interfaces; distinguish verified details from material the implementer still needs to locate.
 
+For responsive UI, default to three representative viewport widths: mobile, tablet, and desktop, chosen from the project's layouts and design references. Add widths only for a specific risk. Check affected breakpoint transitions separately rather than repeating the full behavior suite at every width.
+
 ## Plan template
 
 Save to the authorized `.scratch/<topic>/plan.md`. Keep progress in this file, not in a second mandatory journal.
