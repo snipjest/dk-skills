@@ -1,0 +1,1 @@
+After commits, suggest synchronizing with .agents and .claude.
